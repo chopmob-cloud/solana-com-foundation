@@ -124,3 +124,15 @@ The solana.com website is managed and maintained by the Solana Foundation. See
 - [`apps/templates/AGENTS.md`](./apps/templates/AGENTS.md) — Templates
 - [`apps/accelerate/AGENTS.md`](./apps/accelerate/AGENTS.md) — Accelerate
 - [`apps/breakpoint/AGENTS.md`](./apps/breakpoint/AGENTS.md) — Breakpoint
+
+## Related
+
+<!-- related:begin -->
+Forked into the AlgoVoi estate and filed under the **documentation** category — [browse the documentation category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Adocumentation).
+
+- [`.github`](https://github.com/chopmob-cloud/.github): AlgoVoi organization profile
+- [`algovoi-keystone-sdk`](https://github.com/chopmob-cloud/algovoi-keystone-sdk): Documentation for the AlgoVoi keystone: verifying agentic-action keystone chains and agent passports offline…
+- [`algovoi-product-atlas`](https://github.com/chopmob-cloud/algovoi-product-atlas): Documentation-only atlas of every public AlgoVoi product and how each overlaps the key architectural elements
+- [`chopmob-cloud`](https://github.com/chopmob-cloud/chopmob-cloud): The open substrate for agentic payments
+- [`chopmob-cloud.github.io`](https://github.com/chopmob-cloud/chopmob-cloud.github.io): AlgoVoi substrate hub
+<!-- related:end -->
